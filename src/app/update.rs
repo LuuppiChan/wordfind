@@ -118,6 +118,7 @@ impl App {
                     let words: Vec<_> = self
                         .built_in_word_lists
                         .iter()
+                        .filter(|file| file.selected)
                         .flat_map(|file| file.contents.lines())
                         .map(|word| word.to_compact_string())
                         .collect();
