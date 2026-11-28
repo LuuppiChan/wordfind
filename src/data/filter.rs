@@ -184,7 +184,7 @@ pub enum Filter {
     OnlyLowercase,
     #[strum(serialize = "First uppercase")]
     FirstUppercase,
-    #[strum(serialize = "Only wowels")]
+    #[strum(serialize = "Only vowels")]
     OnlyVowels,
     #[strum(serialize = "Only consonants")]
     OnlyConsonants,
