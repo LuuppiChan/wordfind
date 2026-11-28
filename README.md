@@ -47,6 +47,13 @@ Multithreaded, optimised, memory-efficient and all that good stuff.
 
 Though it will definitely lag way before that. This limit exists because of memory optimisations.
 
+# Downloads
+
+Go to the [latest release](https://github.com/LuuppiChan/wordfind/releases/latest) or choose a download quickly from below.
+
+| [Linux](https://github.com/LuuppiChan/wordfind/releases/latest/download/wordfind) | [Windows](https://github.com/LuuppiChan/wordfind/releases/latest/download/wordfind.exe)
+---|---
+
 # Building
 
 ## 1. Get [rust](https://rust-lang.org/)
