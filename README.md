@@ -46,3 +46,8 @@ Multithreaded, optimised, memory-efficient and all that good stuff.
 ## Max words: 4_294_967_295
 
 Though it will definitely lag way before that. This limit exists because of memory optimisations.
+
+# Building
+
+1. Get [rust](https://rust-lang.org/)
+2. `cargo build` or `cargo build --release`
