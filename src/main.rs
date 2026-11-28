@@ -22,6 +22,7 @@ fn main() -> Result<(), iced::Error> {
     .transparent(true)
     .window(iced::window::Settings {
         transparent: true,
+        blur: true,
         exit_on_close_request: false,
         ..Default::default()
     })
