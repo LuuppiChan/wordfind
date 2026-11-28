@@ -1,8 +1,8 @@
+[![AI:0 ZERO](https://img.shields.io/badge/AI-ZERO-grey?style=flat&logoSize=auto&labelColor=13171f)](https://0rwx.com)
+
 # Wordfind
 
 Simple tool to find words.
-
-[![AI:0 ZERO](https://img.shields.io/badge/AI-ZERO-grey?style=flat&logoSize=auto&labelColor=13171f)](https://0rwx.com)
 
 <img width="1649" height="1077" alt="Screenshot from 2026-11-28 16-18-23" src="https://github.com/user-attachments/assets/e3c97ff7-a248-4c19-9420-02949c2f9db8" />
 (Background not included)
