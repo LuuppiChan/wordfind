@@ -49,5 +49,14 @@ Though it will definitely lag way before that. This limit exists because of memo
 
 # Building
 
-1. Get [rust](https://rust-lang.org/)
-2. `cargo build` or `cargo build --release`
+## 1. Get [rust](https://rust-lang.org/)
+
+## 2. Build
+
+```bash
+git clone https://github.com/LuuppiChan/wordfind.git
+cd wordfind
+cargo build --release
+```
+
+The binary is at `target/release/wordfind` or `target/release/wordfind.exe`.
