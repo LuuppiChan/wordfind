@@ -1,0 +1,43 @@
+[package]
+name = "wordfind"
+version = "0.1.0"
+edition = "2024"
+
+[features]
+default = ["built_in_word_lists"]
+built_in_word_lists = []
+
+# for flamegraph
+# [target.x86_64-unknown-linux-gnu]
+# rustflags = ["-Clink-arg=-Wl,--no-rosegment"]
+
+[profile.release]
+# debug = true
+# Automatically strip symbols from the binary.
+strip = "symbols"
+# Optimize for size rather than speed.
+# opt-level = "z"
+# Enable link-time optimization so the linker can remove unused code.
+lto = "fat"
+opt-level = 3
+# Use a single codegen unit so the optimizer can see all code at once.
+codegen-units = 1
+
+
+[dependencies]
+ahash = "0.8.12"
+anyhow = "1.0.104"
+compact_str = "0.10.0"
+fancy-regex = "0.20.0"
+fuzzy-matcher = "0.3.7"
+iced = { version = "0.14.0", features = ["advanced", "highlighter", "image", "markdown", "tokio"] }
+indexmap = { version = "2.14.0", features = ["rayon"] }
+itertools = "0.15.0"
+rand = "0.10.2"
+rayon = "1.12.0"
+regex = "1.13.1"
+rfd = "0.17.2"
+rustc-hash = "2.1.3"
+serde = { version = "1.0.229", features = ["derive"] }
+strum = { version = "0.28.0", features = ["derive"] }
+tokio = { version = "1.53.1", features = ["full"] }
