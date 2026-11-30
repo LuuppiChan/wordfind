@@ -641,7 +641,7 @@ impl App {
                     },
                 ),
                 Prompt::CloseEvent(id) => {
-                    let dir = env::var("HOME").unwrap_or_default() + "/.config/Luuppi/wordfind";
+                    let dir = env::var("HOME").unwrap_or_default() + "/.config/wordfind";
                     let res = fs::create_dir_all(&dir);
                     if let Err(e) = res {
                         eprintln!("{dir}");
@@ -651,7 +651,7 @@ impl App {
                     if !self.favorite_words.is_empty() {
                         let path = PathBuf::from(
                             env::var("HOME").unwrap_or_default()
-                                + "/.config/Luuppi/wordfind/favorite_words.txt",
+                                + "/.config/wordfind/favorite_words.txt",
                         );
                         let res = fs::write(path, self.favorite_words.iter().join("\n"));
                         if let Err(e) = res {
@@ -659,7 +659,7 @@ impl App {
                         }
                     }
                     let path = env::var("HOME").unwrap_or_default()
-                        + "/.config/Luuppi/wordfind/last_words.txt";
+                        + "/.config/wordfind/last_words.txt";
 
                     if let Ok(f) = File::create(path) {
                         let mut writer = BufWriter::new(f);
