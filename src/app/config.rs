@@ -125,6 +125,24 @@ impl FilterConfig {
                             .contains(&(app.words_all.get_index_of(word).unwrap() as u32))
                     })));
                 }
+                Filter::NoRepeatingCharacters => {
+                    return Some(Matcher::Stateless(Box::new(|word| {
+                        // this could be faster
+                        // but O(n*n) is fine for a quick add
+                        for char in word.chars() {
+                            let mut matches = 0;
+                            for char2 in word.chars() {
+                                if char == char2 {
+                                    matches += 1;
+                                }
+                            }
+                            if matches > 1 {
+                                return false;
+                            }
+                        }
+                        true
+                    })))
+                }
                 _f => return None,
             },
             FilterData::String(string) => {

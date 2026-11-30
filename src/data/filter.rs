@@ -182,6 +182,8 @@ pub enum Filter {
     OnlyAlphabetic,
     #[strum(serialize = "Only lowercase")]
     OnlyLowercase,
+    #[strum(serialize = "No repeating characters")]
+    NoRepeatingCharacters,
     #[strum(serialize = "First uppercase")]
     FirstUppercase,
     #[strum(serialize = "Only vowels")]
@@ -191,7 +193,7 @@ pub enum Filter {
 }
 
 impl Filter {
-    pub const SORTED_CHEAP: [Self; 19] = [
+    pub const SORTED_CHEAP: [Self; 20] = [
         Self::FirstUppercase,
         Self::Length,
         Self::IsChecked,
@@ -204,6 +206,7 @@ impl Filter {
         Self::OnlyLowercase,
         Self::OnlyConsonants,
         Self::OnlyAlphabetic,
+        Self::NoRepeatingCharacters,
         Self::Contains,
         Self::NotContains,
         Self::FuzzyMatch,
@@ -239,7 +242,8 @@ impl Filter {
             | Filter::OnlyConsonants
             | Filter::IsChecked
             | Filter::IsUnchecked
-            | Filter::SortReverse => Default::default(),
+            | Filter::SortReverse
+            | Filter::NoRepeatingCharacters => Default::default(),
         }
     }
 }
