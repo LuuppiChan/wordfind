@@ -134,10 +134,10 @@ impl FilterConfig {
                             for char2 in word.chars() {
                                 if char == char2 {
                                     matches += 1;
+                                    if matches > 1 {
+                                        return false;
+                                    }
                                 }
-                            }
-                            if matches > 1 {
-                                return false;
                             }
                         }
                         true
